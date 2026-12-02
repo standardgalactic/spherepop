@@ -1,5 +1,9 @@
 # Spherepop
 
+[Beyond Parentheses](https://standardgalactic.github.io/spherepop/textbook/beyond-parentheses.pdf)
+
+* [Replacing Parentheses with Spherepop Calculus](https://standardgalactic.github.io/spherepop/textbook/)
+
 [Circle Laboratory](https://standardgalactic.github.io/spherepop/experiments/circles/) — *Interactive Experiments*
 
 [An Introduction to Spherepop](https://standardgalactic.github.io/spherepop/an_introduction_to_spherepop.pdf)
